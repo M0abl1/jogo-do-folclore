@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dltywoty8a5nb"
-path="res://.godot/imported/soldado atirando.png-091a38a946dfaae0d70a35afd9dcb0b9.ctex"
+uid="uid://l4j0fjf215jt"
+path="res://.godot/imported/soldado-andando.png-c5f2519f417bfe4521f918bd169208f2.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/inimigos/soldado atirando.png"
-dest_files=["res://.godot/imported/soldado atirando.png-091a38a946dfaae0d70a35afd9dcb0b9.ctex"]
+source_file="res://assets/inimigos/soldado-andando.png"
+dest_files=["res://.godot/imported/soldado-andando.png-c5f2519f417bfe4521f918bd169208f2.ctex"]
 
 [params]
 

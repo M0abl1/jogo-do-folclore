@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://l4j0fjf215jt"
-path="res://.godot/imported/soldado andando-Photoroom.png-c5f2519f417bfe4521f918bd169208f2.ctex"
+uid="uid://ngjt1i6r300j"
+path="res://.godot/imported/fundo-floresta.jpg-ba6f32513c3f232a464463ac321347e5.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/inimigos/soldado andando-Photoroom.png"
-dest_files=["res://.godot/imported/soldado andando-Photoroom.png-c5f2519f417bfe4521f918bd169208f2.ctex"]
+source_file="res://assets/cenario/fundo-floresta.jpg"
+dest_files=["res://.godot/imported/fundo-floresta.jpg-ba6f32513c3f232a464463ac321347e5.ctex"]
 
 [params]
 

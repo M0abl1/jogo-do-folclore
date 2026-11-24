@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://da1on20jaquoh"
-path="res://.godot/imported/Gemini_Generated_Image_runwz7runwz7runw-Photoroom.png-de254dcccf3e8eac9cb1021619caaa3a.ctex"
+uid="uid://ckj0gd401xj77"
+path="res://.godot/imported/curumim-atacando.png-55cc4459cc4950f3e2d7725cceee81ca.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/inimigos/Gemini_Generated_Image_runwz7runwz7runw-Photoroom.png"
-dest_files=["res://.godot/imported/Gemini_Generated_Image_runwz7runwz7runw-Photoroom.png-de254dcccf3e8eac9cb1021619caaa3a.ctex"]
+source_file="res://assets/personagem/curumim-atacando.png"
+dest_files=["res://.godot/imported/curumim-atacando.png-55cc4459cc4950f3e2d7725cceee81ca.ctex"]
 
 [params]
 

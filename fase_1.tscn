@@ -1,7 +1,7 @@
 [gd_scene load_steps=7 format=4 uid="uid://dky1xhg2p8on8"]
 
-[ext_resource type="Texture2D" uid="uid://ngjt1i6r300j" path="res://assets/cenario/background.jpg" id="1_urf38"]
-[ext_resource type="Texture2D" uid="uid://dtry2efxjaal2" path="res://assets/cenario/cenario2d.png" id="2_ny45v"]
+[ext_resource type="Texture2D" uid="uid://ngjt1i6r300j" path="res://assets/cenario/fundo-floresta.jpg" id="1_urf38"]
+[ext_resource type="Texture2D" uid="uid://dtry2efxjaal2" path="res://assets/cenario/tileset-floresta.png" id="2_ny45v"]
 [ext_resource type="PackedScene" uid="uid://t0jodcsay6t8" path="res://personagem.tscn" id="3_tggv0"]
 [ext_resource type="PackedScene" path="res://inimigos.tscn" id="4_ny45v"]
 

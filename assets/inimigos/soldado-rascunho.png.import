@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ngtaujgynmd1"
-path="res://.godot/imported/curumin-removebg-preview.png-9313c2c9741f95b52db3bb2eae5140ba.ctex"
+uid="uid://bmktqj5cbcuk7"
+path="res://.godot/imported/soldado-rascunho.png-39d475615fcff2b27e592dffb4917249.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/personagem/curumin-removebg-preview.png"
-dest_files=["res://.godot/imported/curumin-removebg-preview.png-9313c2c9741f95b52db3bb2eae5140ba.ctex"]
+source_file="res://assets/inimigos/soldado-rascunho.png"
+dest_files=["res://.godot/imported/soldado-rascunho.png-39d475615fcff2b27e592dffb4917249.ctex"]
 
 [params]
 

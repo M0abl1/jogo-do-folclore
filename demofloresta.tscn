@@ -1,11 +1,11 @@
 [gd_scene load_steps=12 format=3 uid="uid://b5nl8qhpdnjn8"]
 
 [ext_resource type="Script" uid="uid://fhk3w0yjmyn8" path="res://demofloresta.gd" id="1_euhhy"]
-[ext_resource type="Texture2D" uid="uid://dtry2efxjaal2" path="res://assets/cenario/cenario2d.png" id="1_r176x"]
-[ext_resource type="Texture2D" uid="uid://bifdgnfwt2ard" path="res://assets/cenario/cenario2d2.png" id="2_le635"]
+[ext_resource type="Texture2D" uid="uid://dtry2efxjaal2" path="res://assets/cenario/tileset-floresta.png" id="1_r176x"]
+[ext_resource type="Texture2D" uid="uid://bifdgnfwt2ard" path="res://assets/cenario/tileset-floresta-2.png" id="2_le635"]
 [ext_resource type="PackedScene" uid="uid://t0jodcsay6t8" path="res://personagem.tscn" id="3_b676b"]
 [ext_resource type="PackedScene" uid="uid://xglyfkoqg2ou" path="res://inimigos.tscn" id="4_ncleg"]
-[ext_resource type="Texture2D" uid="uid://ngjt1i6r300j" path="res://assets/cenario/background.jpg" id="5_5rnve"]
+[ext_resource type="Texture2D" uid="uid://ngjt1i6r300j" path="res://assets/cenario/fundo-floresta.jpg" id="5_5rnve"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_b676b"]
 

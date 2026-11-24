@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ngjt1i6r300j"
-path="res://.godot/imported/background.jpg-ba6f32513c3f232a464463ac321347e5.ctex"
+uid="uid://da1on20jaquoh"
+path="res://.godot/imported/soldado-morrendo.png-de254dcccf3e8eac9cb1021619caaa3a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/cenario/background.jpg"
-dest_files=["res://.godot/imported/background.jpg-ba6f32513c3f232a464463ac321347e5.ctex"]
+source_file="res://assets/inimigos/soldado-morrendo.png"
+dest_files=["res://.godot/imported/soldado-morrendo.png-de254dcccf3e8eac9cb1021619caaa3a.ctex"]
 
 [params]
 
