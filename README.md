@@ -53,3 +53,7 @@ demofloresta.gd zona de morte da fase
 - [Carlos Segundo](https://github.com/C4rloSegundo)
 
 Fonte pixel art: [m5x7](https://managore.itch.io/m5x7), de Daniel Linssen.
+
+## Licença
+
+O código-fonte (scripts `.gd` e cenas) está sob a licença [MIT](LICENSE). Assets de terceiros, como a fonte m5x7, seguem as licenças dos respectivos autores.
